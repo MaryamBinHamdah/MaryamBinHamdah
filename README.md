@@ -34,7 +34,23 @@ I am a **Data Science student at HCT** with a deep-rooted passion for uncovering
 | **Design & Tools** | Git, GitHub |
 
 ---
+### 🏆 Certifications
 
+I have completed several professional certifications that align with my interest in Data Science, AI, and Systems Analysis.
+
+| Certification | Issuing Organization | Key Skills |
+| :--- | :--- | :--- |
+| **Microsoft Certified: Azure AI Fundamentals** | Microsoft | Generative AI, Computer Vision, NLP, ML |
+| **Systems Analysis and Design (IIBA®)** | HCT / IIBA | Requirements Analysis, Business Analysis |
+| **Introduction to Data Science** | Cisco Networking Academy | Data Analytics, AI & ML |
+| **Introduction to Cybersecurity** | Cisco Networking Academy | Online Safety, Cyber Threats |
+| **Administration and Operation** | Bizagi | Business Process Modeling (BPMN) |
+| **Scrum: The Basics** | LinkedIn Learning | Agile Methodology, Scrum |
+
+---
+
+<img width="74" height="77" alt="image" src="https://github.com/user-attachments/assets/19e430ee-05f0-41ef-b6a3-a92f7db89e7e" /> *Verified Microsoft Credential ID: [wYuxE-2FMo](https://verify.certiport.com/)*
+---
 ### 🌟 Featured Projects
 Here is a selection of my work that showcases my skills and passion in Data Science and AI. Each project represents a unique challenge and a comprehensive solution.
 | | |
